@@ -16,7 +16,6 @@ public class TreeInsertTests
         // After implementing 'no duplicates' rule,
         // this next insert will have no effect on the tree.
         tree.Insert(7);
-
         tree.Insert(4);
         tree.Insert(10);
         tree.Insert(1);

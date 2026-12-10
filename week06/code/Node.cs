@@ -21,7 +21,8 @@ public class Node
             else
                 Left.Insert(value);
         }
-        else
+        // I need to specify the condition to solve the problem
+        else if (value > Data)
         {
             // Insert to the right
             if (Right is null)
@@ -34,6 +35,11 @@ public class Node
     public bool Contains(int value)
     {
         // TODO Start Problem 2
+        if (value == Data)
+            return true;
+        else
+            Right.Contains(value);
+
         return false;
     }
 
