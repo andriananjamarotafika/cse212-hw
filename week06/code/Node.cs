@@ -37,10 +37,11 @@ public class Node
         // TODO Start Problem 2
         if (value == Data)
             return true;
-        else
-            Right.Contains(value);
 
-        return false;
+        if (value < Data)
+            return Left != null && Left.Contains(value);
+
+        return Right != null && Right.Contains(value);
     }
 
     public int GetHeight()
